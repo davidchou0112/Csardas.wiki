@@ -5,7 +5,7 @@
 
 ### Images
 * [C] : Logged-in users can create images/photos.
-* [R] : Users can view all listed images/photos on the explore page, as well as each individual image on the image details page.
+* [R] : Users can view all images/photos on the explore page, as well as each individual image on the sing image page.
 * [U] : Logged-in users can update the details of any images belonging to their account.
 * [D] : Logged-in Users can delete any images belonging to their account.
 
@@ -17,8 +17,8 @@
 
 ### Likes
 * [C] : Logged-in users can like an image.
-* [R] : Logged-in users can view all their likes from the website.
-* [D] : Logged-in users can delete any likes from their accounts.
+* [R] : Logged-in users can view their likes.
+* [D] : Logged-in users can remove likes.
 
 ### Tags
 * [C] : Logged-in users can create tags for images belonging to their account.
