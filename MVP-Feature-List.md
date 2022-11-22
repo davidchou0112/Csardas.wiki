@@ -4,16 +4,16 @@
 * New users can bypass account creation and log in with a demo account via the "Demo User" log-in option.
 
 ### Images
-* [ CREATE ] : Logged-in users can create images/photos.
-* [ READ ] : Users can view all listed images/photos on the explore page, as well as each individual image on the image details page.
-* [ UPDATE ] : Logged-in users can update the details of any images belonging to their account.
-* [ DELETE ] : Logged-in Users can delete any images belonging to their account.
+* [C] : Logged-in users can create images/photos.
+* [R] : Users can view all listed images/photos on the explore page, as well as each individual image on the image details page.
+* [U] : Logged-in users can update the details of any images belonging to their account.
+* [D] : Logged-in Users can delete any images belonging to their account.
 
 ### Comments
-* [ CREATE ] : Logged-in users can create comments for images/photos.
-* [ READ ] : Users can view all comments for an image when viewing an individual image details page.
-* [ UPDATE ] : Logged-in users can update any image comment created/posted from their account.
-* [ DELETE ] : Logged-in users can delete any image comment created/posted from their account.
+* [C] : Logged-in users can create comments for images/photos.
+* [R] : Users can view all comments for an image when viewing an individual image details page.
+* [U] : Logged-in users can update any image comment created/posted from their account.
+* [D] : Logged-in users can delete any image comment created/posted from their account.
 
 ### Likes
 * [ CREATE ] : Logged-in users can like an image.
