@@ -43,3 +43,42 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
+
+### Images
+
+* As a logged-in user, I want to be able to see all the images uploaded by other people.
+  * While logged-in on the site:
+      * User should be able to:
+            * Create images/photos.
+            * View all images/photos.
+            * Update an uploaded image/photos.
+            * Delete an image/photos.
+
+
+### Comments
+
+* As a logged-in user, I want to be able to see all the comments left by other people.
+  * While logged-in on the site:
+      * User should be able to:
+            * Create comment.
+            * View comments.
+            * Update a comment.
+            * Delete a comment.
+
+
+### Likes:
+* Logged-in user can:
+* View likes.
+* User can like an image.
+* User can remove like from an image.
+
+### Tags:
+* Logged-in user can:
+* View tagged images.
+* User can create tags for an image.
+* User can remove tags from an image.
+
+### Potential Bonus Feature:
+### Search Bar:
+* User can create searches for an images by its tag.
+* User can view the search results.
