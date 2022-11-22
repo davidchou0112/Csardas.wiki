@@ -16,15 +16,15 @@
 * [D] : Logged-in users can delete any image comment created/posted from their account.
 
 ### Likes
-* [ CREATE ] : Logged-in users can like an image.
-* [ READ ] : Logged-in users can view all their likes from the website.
-* [ DELETE ] : Logged-in users can delete any likes from their accounts.
+* [C] : Logged-in users can like an image.
+* [R] : Logged-in users can view all their likes from the website.
+* [D] : Logged-in users can delete any likes from their accounts.
 
 ### Tags
-* [ CREATE ] : Logged-in users can create tags for images belonging to their account.
-* [ READ ] : Users can view the tags of any listed images.
-* [ DELETE ] : Logged-in users can delete any tags belonging to an image created/posted from their account.
+* [C] : Logged-in users can create tags for images belonging to their account.
+* [R] : Users can view the tags of any listed images.
+* [D] : Logged-in users can delete any tags belonging to an image created/posted from their account.
 
 ### Search
-* [ CREATE ] : Users can create searches for images with the associated image titles/tags
-* [ READ ] : Users can are able to view the search results
+* [C] : Users can create searches for images with the associated image titles/tags
+* [R] : Users can are able to view the search results
