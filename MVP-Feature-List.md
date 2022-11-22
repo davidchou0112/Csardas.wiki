@@ -25,6 +25,6 @@
 * [R] : Users can view the tags of any listed images.
 * [D] : Logged-in users can delete any tags belonging to an image created/posted from their account.
 
-### Search
+### (Potential Bonus) Search
 * [C] : Users can create searches for images with the associated image titles/tags
 * [R] : Users can are able to view the search results
