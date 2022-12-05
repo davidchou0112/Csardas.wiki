@@ -15,12 +15,12 @@
 * [U] : Logged-in users can update any image comment created/posted from their account.
 * [D] : Logged-in users can delete any image comment created/posted from their account.
 
-### Likes
+### (Potential Bonus) Likes
 * [C] : Logged-in users can like an image.
 * [R] : Logged-in users can view their likes.
 * [D] : Logged-in users can remove likes.
 
-### Tags
+### (Potential Bonus) Tags
 * [C] : Logged-in users can create tags for images belonging to their account.
 * [R] : Users can view the tags of any listed images.
 * [D] : Logged-in users can delete any tags belonging to an image created/posted from their account.
