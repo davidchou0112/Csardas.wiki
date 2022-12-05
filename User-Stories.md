@@ -65,6 +65,7 @@
             * Update a comment.
             * Delete a comment.
 
+### Potential Bonus Feature:
 
 ### Likes:
 * Logged-in user can:
@@ -78,7 +79,7 @@
 * User can create tags for an image.
 * User can remove tags from an image.
 
-### Potential Bonus Feature:
+
 ### Search Bar:
 * User can create searches for an images by its tag.
 * User can view the search results.
