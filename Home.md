@@ -1,1 +1,1 @@
-[_______] is a clone of Flickr, an image hosting website where users can upload, view, and comment on other users photos.
+Csardas is a clone of Flickr, an image hosting website where users can upload, view, and comment on other users photos.
